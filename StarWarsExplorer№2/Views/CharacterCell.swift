@@ -45,6 +45,7 @@ class CharacterCell: UICollectionViewCell {
         
         characterImageView.contentMode = .scaleAspectFit
         characterImageView.image = UIImage(systemName: "person.fill")
+        characterImageView.tintColor = .darkGray
         
         nameLabel.font = .systemFont(ofSize: 16, weight: .bold)
         nameLabel.textColor = .label
