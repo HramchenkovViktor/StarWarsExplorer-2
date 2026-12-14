@@ -20,6 +20,8 @@
     },
   ],
   "files": [
+    { "kind": "folder", "path": "Extensions", "target-membership": [ "StarWarsExplorer№2" ] },
+    { "kind": "folder", "path": "Resources", "target-membership": [ "StarWarsExplorer№2" ] },
     {
       "kind": "folder",
       "path": "StarWarsExplorer№2",
@@ -41,6 +43,7 @@
         { "path": "<PRODUCTS>/StarWarsExplorer№2.app", "id": "77CD313E30D008110062D675", "type": "wrapper.application", "index": false },
       ],
     },
+    { "kind": "folder", "path": "Services", "target-membership": [ "StarWarsExplorer№2" ] },
   ],
   "targets": [
     {
